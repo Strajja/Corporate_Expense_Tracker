@@ -1,0 +1,30 @@
+{
+    "categories": {
+      "reprezentacija": "REPRESENTATION",
+      "rucak": "REPRESENTATION",
+      "vecera": "REPRESENTATION",
+      "client lunch": "REPRESENTATION",
+      "client dinner": "REPRESENTATION",
+      "representation": "REPRESENTATION",
+      "prevoz": "TRANSPORTATION",
+      "gorivo": "TRANSPORTATION",
+      "taxi": "TRANSPORTATION",
+      "transport": "TRANSPORTATION",
+      "flight": "TRANSPORTATION",
+      "transportation": "TRANSPORTATION",
+      "oprema": "EQUIPMENT",
+      "laptop": "EQUIPMENT",
+      "monitor": "EQUIPMENT",
+      "keyboard": "EQUIPMENT",
+      "equipment": "EQUIPMENT",
+      "edukacija": "EDUCATION",
+      "kurs": "EDUCATION",
+      "konferencija": "EDUCATION",
+      "course": "EDUCATION",
+      "education": "EDUCATION"
+    },
+    "anomaly_thresholds": {
+      "z_score_limit": 2.0,
+      "high_value_rsd": 50000.0
+    }
+  }
